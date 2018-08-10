@@ -32,12 +32,60 @@ Select Sar_linux.log and click Open
 
 [[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/2SelectSarLog.jpg|alt=SarBox Select Sar Log]]
 
-## Configuration
+## Configuration Setting
 
 Enter the values as required. Descriptions are provided below.
 
 [[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/3SelectSetting.jpg|alt=SarBox Select Setting]]
 
-> It converts “absolute timestamp” to “relative timestamp”. I.e. 10:21:50 AM is converted to Thu Jan 01 10:21:50 IST 1970. This will be followed for all other lines in sar log.
+> Truncate first 2 lines which are sar log header and empty line. These two lines are not used by SarBox to process output.
+
+> Select Date Time format correctly. There are few common format available or user can add of their own.
+
+> Calculate sar log interval and provide the value
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/3ParseTime.jpg|alt=SarBox Relative Time]]
+
+> SarBox converts “absolute timestamp” to “relative timestamp”. I.e. 01:08:44 PM is converted to Thu Jan 01 13:08:44 IST 1970. This will be followed for all other lines in sar log.
 
 > Relative Timestamp is required because there is no date in selected sar log and the log can run for more than 1 day in which case time will be repetitive. In order to maintain the sequence of sar data, a relative date is added based on their occurrence in sar log.
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/4ConfirmSetting.jpg|alt=SarBox Confirm Setting]]
+
+## Duration
+
+Enter the values as required to select duration for SarBox to process and provide output. Descriptions are provided below.
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/5SelectDuration.jpg|alt=SarBox Select Duration]]
+
+Click Apply and OK
+
+## SarBox Output
+
+SarBox has parsed selected sar log and displayed Counters available in sar log.
+
+Select any counter to get the details.
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/6SarBox.jpg|alt=SarBox Output]]
+
+## Export
+
+Parsed sar log can be exported into csv or PDF format
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/7ExportOptions.jpg|alt=SarBox Export Option]]
+
+## PDF Output
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/8PDFOutput.jpg|alt=SarBox PDF Output]]
+
+## Configuration Files
+
+SarBox is highly configurable. User can add, modify or delete counter name.
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/9BinFolder.jpg|alt=SarBox Bin Folder]]
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/10ConfigurationFile.jpg|alt=SarBox Configuration Files]]
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/11SarCounterCollection.jpg|alt=SarBox Counter Collection]]
+
+[[https://github.com/sumitbiswasgit/sarbox/blob/master/Help_Images/12CounterName.jpg|alt=SarBox Output After Configuring Counter Name]]
